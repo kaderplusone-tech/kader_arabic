@@ -1,0 +1,28 @@
+/* Only the Arabic range is taken from this font; Latin text stays in Inter. */
+@font-face {
+	font-family: "Kader Arabic";
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url("../fonts/noto-sans-arabic.woff2") format("woff2");
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF,
+		U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+:root {
+	--ion-font-family: "Kader Arabic", "InterVar", "Inter", sans-serif !important;
+}
+
+html,
+body,
+button,
+input,
+select,
+textarea {
+	font-family: "Kader Arabic", "InterVar", "Inter", sans-serif !important;
+}
+
+/* Any letter spacing detaches Arabic letters. */
+[dir="rtl"] * {
+	letter-spacing: 0 !important;
+}
